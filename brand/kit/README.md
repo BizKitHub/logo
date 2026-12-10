@@ -1,8 +1,5 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./animated/kit-wake-dark.svg">
-    <img src="./animated/kit-wake-light.svg" alt="Kit waking up from the BizKitHub logo" width="200">
-  </picture>
+  <img src="../readme/kit-wake-dark-tile.svg" alt="Kit waking up from the BizKitHub logo" width="200">
 </div>
 
 # Kit, the BizKitHub AI agent
@@ -34,10 +31,7 @@ Kit introduces itself as: *"Hi, I'm Kit. In BizKitHub I watch orders, match paym
 
 Kit is not a new drawing. It reuses the three parts of the [Orbit Satelit mark](https://docs.bizkithub.com/en/logo#meaning) and moves them:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./kit-wake-storyboard-dark.svg">
-  <img src="./kit-wake-storyboard-light.svg" alt="Kit waking up from the logo mark into a face, in five steps" width="750">
-</picture>
+<img src="../readme/kit-wake-storyboard-dark-tile.svg" alt="Kit waking up from the logo mark into a face, in five steps" width="750">
 
 | Logo part | Meaning in the logo | Becomes in Kit |
 |---|---|---|
@@ -52,7 +46,7 @@ So the agent literally looks at the world with the customer and the detail, fram
 
 | Until 23 November 2026: "Agent" | Since 23 November 2026: Kit |
 |---|---|
-| <img src="./legacy/agent-golem.svg" alt="Agent, the steam-golem mascot that preceded Kit" height="200"> | <picture><source media="(prefers-color-scheme: dark)" srcset="./kit-dark.svg"><img src="./kit-light.svg" alt="Kit" height="160"></picture> |
+| <img src="../readme/agent-golem-tile.svg" alt="Agent, the steam-golem mascot that preceded Kit" height="200"> | <img src="../readme/kit-dark-tile.svg" alt="Kit" height="160"> |
 
 - **17 August 2026.** The admin's AI agent got its first mascot, **Agent**: a steam golem in brand colours with a kettle on its back, a glowing chest furnace, steam puffs and blinking eyes. In the header it had to be cropped to the head only ([`agent-golem-head.svg`](./legacy/agent-golem-head.svg)), because the full figure turned to mush at icon size.
 - **23 November 2026.** The new bizkithub.com homepage introduced **Kit** (*"Meet Kit. The AI agent that works with your data."*), and on the same day Kit replaced the golem everywhere in the admin: header button, side panel, chat and the Connect AI agent dialog. Kit got its moods (thinking, answering, error) the same day.
@@ -86,16 +80,16 @@ This mirrors the logo's [colour versions](https://docs.bizkithub.com/en/logo#col
 
 ## Poses
 
-Every pose exists for light and dark surfaces (the images below switch with your GitHub theme). All files are in [`poses/`](./poses/).
+Every pose exists for light and dark surfaces. The previews below show the dark-surface version on the BizKitHub graphite tile; both versions of every pose are in [`poses/`](./poses/).
 
 | Awake | Asleep (logo) | Happy | Wink |
 |:-:|:-:|:-:|:-:|
-| <picture><source media="(prefers-color-scheme: dark)" srcset="./kit-dark.svg"><img src="./kit-light.svg" alt="Kit awake" width="96"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="./poses/kit-logo-dark.svg"><img src="./poses/kit-logo-light.svg" alt="Kit asleep, which is the logo mark" width="96"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="./poses/kit-happy-dark.svg"><img src="./poses/kit-happy-light.svg" alt="Kit happy" width="96"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="./poses/kit-wink-dark.svg"><img src="./poses/kit-wink-light.svg" alt="Kit winking" width="96"></picture> |
+| <img src="../readme/kit-dark-tile.svg" alt="Kit awake" width="96"> | <img src="../readme/kit-logo-dark-tile.svg" alt="Kit asleep, which is the logo mark" width="96"> | <img src="../readme/kit-happy-dark-tile.svg" alt="Kit happy" width="96"> | <img src="../readme/kit-wink-dark-tile.svg" alt="Kit winking" width="96"> |
 | Default. Blinks every few seconds. | Before waking up; identical to the symbol. | After finishing a task, on hover, when greeting. | On click, after an answer arrives. |
 
 | Thinking | Searching | Answering | Error |
 |:-:|:-:|:-:|:-:|
-| <picture><source media="(prefers-color-scheme: dark)" srcset="./poses/kit-thinking-dark.svg"><img src="./poses/kit-thinking-light.svg" alt="Kit thinking" width="96"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="./poses/kit-searching-dark.svg"><img src="./poses/kit-searching-light.svg" alt="Kit searching" width="96"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="./poses/kit-answering-dark.svg"><img src="./poses/kit-answering-light.svg" alt="Kit answering" width="96"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="./poses/kit-error-dark.svg"><img src="./poses/kit-error-light.svg" alt="Kit in the error state" width="96"></picture> |
+| <img src="../readme/kit-thinking-dark-tile.svg" alt="Kit thinking" width="96"> | <img src="../readme/kit-searching-dark-tile.svg" alt="Kit searching" width="96"> | <img src="../readme/kit-answering-dark-tile.svg" alt="Kit answering" width="96"> | <img src="../readme/kit-error-dark-tile.svg" alt="Kit in the error state" width="96"> |
 | Looks up and to the left; the antenna pulses. | Eyes narrow while reading through data. | Looks down at the text it writes; the antenna pulses. | Eyes droop and drop. |
 
 **Avatars** for chat integrations and profile pictures: [`kit-avatar-light`](./kit-avatar-light.svg) (blush `#FBEEEB` disc) and [`kit-avatar-dark`](./kit-avatar-dark.svg) (graphite `#1D2125` disc), SVG and 512 px PNG.
@@ -106,7 +100,7 @@ Kit is alive in the product. The animated SVGs in [`animated/`](./animated/) rep
 
 | Wake-up loop (9 s) | Working loop (6 s) |
 |:-:|:-:|
-| <picture><source media="(prefers-color-scheme: dark)" srcset="./animated/kit-wake-dark.svg"><img src="./animated/kit-wake-light.svg" alt="Kit waking up, winking, smiling and falling asleep again" width="140"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="./animated/kit-working-dark.svg"><img src="./animated/kit-working-light.svg" alt="Kit thinking, searching, answering and smiling" width="140"></picture> |
+| <img src="../readme/kit-wake-dark-tile.svg" alt="Kit waking up, winking, smiling and falling asleep again" width="140"> | <img src="../readme/kit-working-dark-tile.svg" alt="Kit thinking, searching, answering and smiling" width="140"> |
 | asleep → wake → wink → smile → blink → asleep | thinking → searching → answering → happy |
 
 | Behaviour | Timing in the product |

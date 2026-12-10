@@ -296,14 +296,24 @@ Kit replaced *Agent*, the steam-golem mascot, on 23 November 2026, in the admin 
     </td>
     <td>
       <a href="./brand/vikitron/vikitron-icon.svg">SVG</a> ·
-      <a href="./brand/vikitron/vikitron-icon.png">PNG</a> ·
-      <a href="./brand/vikitron/favicon.ico">ICO</a>
+      <a href="./brand/vikitron/vikitron-icon.png">PNG</a>
     </td>
   </tr>
 </table>
 
 - The two logo variants differ only in the colour of "tron.com" and the magnifier: `#294159` (navy) on light backgrounds, `#FFFFFF` on dark ones. "viki" stays `#E35840` in both.
-- The icon carries its own `#EC6C50` tile with a white magnifier, so one file works on light and dark backgrounds alike.
+- The icon carries both logo colours: a navy `#294159` tile, the white ring of the magnifier and a `#E35840` handle. The magnifier is measured from the one in "tron": the same ring-to-diameter ratio, a handle with flat ends, separated from the ring by a gap and pointing down to the left. Its own tile makes one file work on light and dark backgrounds alike.
+- [`vikitron-icon.svg`](./brand/vikitron/vikitron-icon.svg) (512 × 512) has the exact geometry of the logo, for PWA, social networks and avatars. [`favicon.svg`](./brand/vikitron/favicon.svg) is the browser-tab version (16 to 32 px): ring and handle are slightly heavier and the gap a little wider, so they do not merge at 16 px (the same idea as the BizKitHub [optical version](#construction)).
+
+| File | Use |
+|---|---|
+| [`favicon.svg`](./brand/vikitron/favicon.svg) | Browser tab, modern browsers |
+| [`favicon.ico`](./brand/vikitron/favicon.ico) | Browser tab, older browsers (16, 32 and 48 px) |
+| [`apple-touch-icon.png`](./brand/vikitron/apple-touch-icon.png) | iOS home screen, 180 px, square (iOS rounds the corners itself) |
+| [`icon-192.png`](./brand/vikitron/icon-192.png) · [`vikitron-icon.png`](./brand/vikitron/vikitron-icon.png) | Web app manifest, 192 and 512 px |
+| [`vikitron-icon.svg`](./brand/vikitron/vikitron-icon.svg) | Large icon, PWA, social networks, avatars |
+
+The earlier orange icon (brick tile with a white magnifier, July to December 2026) is kept in [`brand/vikitron/legacy/`](./brand/vikitron/legacy/).
 
 ## Usage policy
 

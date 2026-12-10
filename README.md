@@ -21,7 +21,7 @@ Complete corporate identity for web applications and marketing: logo, symbol, av
 - **Colour system**: <https://docs.bizkithub.com/en/color>
 - **CDN**: <https://cdn.bizkithub.com/images/bkh-logo/>
 
-**Contents**: [The mark](#the-mark) · [How it came about](#how-it-came-about) · [Construction](#construction) · [Primary logo](#primary-logo) · [Logo with subtitle](#logo-with-subtitle) · [Symbol](#symbol--vertical-lockup) · [Avatars](#avatars) · [Social covers](#social-covers) · [Color palette](#color-palette) · [Picking the right variant](#picking-the-right-variant) · [VikiTron](#vikitron) · [Usage policy](#usage-policy)
+**Contents**: [The mark](#the-mark) · [How it came about](#how-it-came-about) · [Construction](#construction) · [Primary logo](#primary-logo) · [Logo with subtitle](#logo-with-subtitle) · [Symbol](#symbol--vertical-lockup) · [Avatars](#avatars) · [Social covers](#social-covers) · [Color palette](#color-palette) · [Picking the right variant](#picking-the-right-variant) · [Kit, the AI agent](#kit-the-ai-agent) · [VikiTron](#vikitron) · [Usage policy](#usage-policy)
 
 ## The mark
 
@@ -96,7 +96,7 @@ The symbol sits on a **64 × 64 unit grid**. One **module is 10 units**, and it 
 | 6 | **Breathing room** | Core to ring and core to satellite are both **8.5**. Satellite to the ring ends is **4.4**. |
 | 7 | **Outline** | 50 × 50 units (7 to 57). The protective zone adds 10 units (one satellite) on each side. |
 
-**Reading the drawing**: blue lines are construction guides, the dashed square is the 50 × 50 outline, and the arc outside the ring marks the 56° opening between the two gap rays. Coordinates are `x / y` in grid units from the top-left corner, matching the SVG `viewBox`.
+**Reading the drawing**: blue lines are construction guides, the dashed square is the 50 × 50 outline, and the arc outside the ring marks the 56° opening between the two gap rays. Coordinates are `x / y` in grid units from the top-left corner, matching the SVG `viewBox`. The drawing is rendered from the docs page by [`scripts/render-construction.mjs`](./scripts/render-construction.mjs).
 
 **Optical version (24 px and below)**. Small sizes use a heavier drawing, otherwise the satellite merges with the ring on screen. [`bizkithub-symbol-small.svg`](./brand/logo/bizkithub-symbol-small.svg) and [`favicon.svg`](./brand/logo/favicon.svg) already use it:
 
@@ -260,6 +260,28 @@ Legacy filenames continue to work via the CDN for backward compatibility:
 - Dark: `https://cdn.bizkithub.com/images/bkh-logo/bkh-dark.svg`
 
 These files are preserved under [`./brand/legacy/`](./brand/legacy/) and remain the source for the CDN. All new assets live under [`./brand/`](./brand/).
+
+## Kit, the AI agent
+
+<table>
+  <tr>
+    <td width="170" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./brand/kit/animated/kit-wake-dark.svg">
+        <img src="./brand/kit/animated/kit-wake-light.svg" alt="Kit waking up from the BizKitHub logo" width="140">
+      </picture>
+    </td>
+    <td>
+      <b>Kit</b> is the AI agent built into BizKitHub: it works with the organisation's data in the admin chat, reads with the member's permissions and drafts actions for a person to confirm. Visually, Kit is <b>the logo that woke up</b>: the ring turns a quarter, the core becomes the left eye, the satellite drops in as the right eye and an antenna grows out of the gap. Asleep, Kit is exactly the <a href="#the-mark">Orbit Satelit mark</a>.
+    </td>
+  </tr>
+</table>
+
+Kit replaced *Agent*, the steam-golem mascot, on 23 November 2026, in the admin and on bizkithub.com. It comes in light and dark tones, seven poses (asleep, happy, wink, thinking, searching, answering, error), round avatars and animated loops.
+
+→ **[Kit's character sheet](./brand/kit/README.md)**: meaning, story, construction, colours, poses, animation, where Kit appears, usage rules and all files.
+
+→ What Kit does in the product: [AI assistant and agents](https://docs.bizkithub.com/en/ai-assistant-and-agents) · the mark Kit is built from: [logo guidelines](https://docs.bizkithub.com/en/logo).
 
 ## VikiTron
 

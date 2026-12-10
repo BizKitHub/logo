@@ -1,0 +1,30 @@
+{
+  "about": "Colours close to the brand palette that are deliberately NOT brand colours. Each entry needs a reason. Used by scripts/check-brand-colors.mjs.",
+  "hex": {
+    "#B03A2A": "frontend v3 --err status tone (light). Status colours are not brand.",
+    "#F2998B": "frontend v3 --err status tone (dark). Status colours are not brand.",
+    "#FDECEC": "core backup e-mail: error callout background (status, not brand)."
+  },
+  "paths": [
+    {
+      "pattern": "^cdn/public/flag/",
+      "reason": "Country flags: national colours."
+    },
+    {
+      "pattern": "^admin/src/components/Color/ColorPicker\\.tsx$",
+      "reason": "User colour-picker presets, not brand usage."
+    },
+    {
+      "pattern": "^core/public/logo\\.svg$",
+      "reason": "Legacy pre-2026 logo kept at its public URL for old e-mails; not referenced in code."
+    },
+    {
+      "pattern": "^logo/brand/(legacy|kit/legacy|vikitron)/",
+      "reason": "Archived artwork and the independent VikiTron brand."
+    },
+    {
+      "pattern": "^logo/COLORS\\.md$",
+      "reason": "Its changelog and history quote the replaced values on purpose."
+    }
+  ]
+}

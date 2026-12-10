@@ -1,0 +1,42 @@
+{
+  "name": "BizKitHub brand colours",
+  "version": "1.0.0",
+  "updated": "2026-12-10",
+  "docs": "https://github.com/BizKitHub/logo/blob/main/COLORS.md",
+  "logo": {
+    "brick": { "hex": "#EC6C50", "rgb": [236, 108, 80], "role": "The ring. The brand accent." },
+    "terracotta": { "hex": "#C24E36", "rgb": [194, 78, 54], "role": "The satellite on light. Primary buttons (white label, 4.73:1)." },
+    "graphite": { "hex": "#1D2125", "rgb": [29, 33, 37], "role": "The core and the wordmark. Our black. Dark brand surfaces." },
+    "sand": { "hex": "#D8B98C", "rgb": [216, 185, 140], "role": "The satellite on dark surfaces." },
+    "white": { "hex": "#FFFFFF", "rgb": [255, 255, 255], "role": "Core and wordmark on dark surfaces. Negative versions." }
+  },
+  "supporting": {
+    "brickLight": { "hex": "#F59076", "rgb": [245, 144, 118], "role": "Brand text and links on dark surfaces (7.0:1 on graphite)." },
+    "terracottaDeep": { "hex": "#A6432E", "rgb": [166, 67, 46], "role": "Brand text and links on light surfaces (6.06:1 on white), hover of terracotta." },
+    "blush": { "hex": "#FBEEEB", "rgb": [251, 238, 235], "role": "Brand tint: selected rows, badges, the mono version and Kit avatar background." },
+    "night": { "hex": "#0C0D0F", "rgb": [12, 13, 15], "role": "Deepest dark: footer, code blocks, hero banners; body text on light." }
+  },
+  "roles": {
+    "accent": { "light": "brick", "dark": "brick", "use": "Logo ring, icons, focus ring, large type, charts accent. Never body text or a white label on light." },
+    "action": { "light": "terracotta", "dark": "terracotta", "hover": "terracottaDeep", "use": "Primary button background with a white label." },
+    "brandText": { "light": "terracottaDeep", "dark": "brickLight", "use": "Links and brand-coloured text." },
+    "tint": { "light": "blush", "dark": "brick at 15 % over the surface", "use": "Selected and highlighted backgrounds." },
+    "brandSurface": { "light": "graphite", "dark": "graphite", "use": "Dark headers, toasts, app icon, dark logo background." },
+    "deepSurface": { "light": "night", "dark": "night", "use": "Footer, code, terminal, hero." }
+  },
+  "kit": {
+    "ringAndAntenna": "brick",
+    "leftEye": { "light": "graphite", "dark": "white", "cssVar": "--kit-a" },
+    "rightEye": { "light": "terracotta", "dark": "sand", "cssVar": "--kit-b" }
+  },
+  "webTokens": {
+    "--brand": "brick",
+    "--brand-2 / --brand-light": "brickLight",
+    "--brand-deep": "terracotta",
+    "--brand-deep-hover": "terracottaDeep",
+    "--brand-ink": "terracottaDeep (light) / brickLight (dark)",
+    "--secondary": "blush",
+    "--primary / --ink-soft": "graphite",
+    "--ink (light)": "night"
+  }
+}

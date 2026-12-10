@@ -1,0 +1,20 @@
+/*
+ * BizKitHub brand colours, v1.0.0 (2026-12-10).
+ * Canonical source: github.com/BizKitHub/logo, colors/bkh-colors.json. Rules: COLORS.md.
+ * Copy these values; never type a brand hex by hand. `node logo/scripts/check-brand-colors.mjs`
+ * flags near-miss values in every BKH repo.
+ */
+:root {
+  /* Logo colours */
+  --bkh-brick: #ec6c50;
+  --bkh-terracotta: #c24e36;
+  --bkh-graphite: #1d2125;
+  --bkh-sand: #d8b98c;
+  --bkh-white: #ffffff;
+
+  /* Supporting colours (one role each) */
+  --bkh-brick-light: #f59076;      /* brand text on dark */
+  --bkh-terracotta-deep: #a6432e;  /* brand text on light, hover of terracotta */
+  --bkh-blush: #fbeeeb;            /* brand tint */
+  --bkh-night: #0c0d0f;            /* deepest dark surface, ink on light */
+}

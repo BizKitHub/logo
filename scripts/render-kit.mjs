@@ -20,7 +20,7 @@ function morph(m) {
     b: { x: bx, y: by, w: lp(10, 7.5, bs), h: lp(10, 11, bs) }, ant: m > 0.66 ? ob(sg(m, 0.66, 0.92)) : 0 };
 }
 const CORAL = '#EC6C50';
-const TONES = { light: { a: '#1D2125', b: '#C24F37' }, dark: { a: '#FFFFFF', b: '#D8B98C' } };
+const TONES = { light: { a: '#1D2125', b: '#C24E36' }, dark: { a: '#FFFFFF', b: '#D8B98C' } };
 // s = { m, look:[x,y], happy, sad, sq, bA, bB, pulse }
 function attrs(s) {
   const p = morph(s.m), e = cl((s.m - 0.8) / 0.2), L = s.look ?? [0, 0];

@@ -74,9 +74,9 @@ The wake-up morph takes the ring rotation, the satellite's path over the top (a 
 |---|---|---|
 | Ring and antenna | Brick `#EC6C50` | Brick `#EC6C50` (never changes) |
 | Left eye (core) | Graphite `#1D2125` | White `#FFFFFF` |
-| Right eye (satellite) | Terracotta `#C24F37` | Sand `#D8B98C` |
+| Right eye (satellite) | Terracotta `#C24E36` | Sand `#D8B98C` |
 
-This mirrors the logo's [colour versions](https://docs.bizkithub.com/en/logo#color-versions): primary on light, primary-dark on dark. In code, the left eye is `--kit-a` (default `currentColor`), the right eye `--kit-b`, and `tone="dark"` switches the right eye to sand.
+This mirrors the logo's [colour versions](https://docs.bizkithub.com/en/logo#color-versions): primary on light, primary-dark on dark. In code, the left eye is `--kit-a` (default `currentColor`), the right eye `--kit-b`, and `tone="dark"` switches the right eye to sand. All values come from the nine-colour rule in [COLORS.md](../../COLORS.md).
 
 ## Poses
 

@@ -21,7 +21,7 @@ Complete corporate identity for web applications and marketing: logo, symbol, av
 - **Colour system**: <https://docs.bizkithub.com/en/color>
 - **CDN**: <https://cdn.bizkithub.com/images/bkh-logo/>
 
-**Contents**: [The mark](#the-mark) · [How it came about](#how-it-came-about) · [Construction](#construction) · [Primary logo](#primary-logo) · [Logo with subtitle](#logo-with-subtitle) · [Symbol](#symbol--vertical-lockup) · [Avatars](#avatars) · [Social covers](#social-covers) · [Color palette](#color-palette) · [Picking the right variant](#picking-the-right-variant) · [Usage policy](#usage-policy)
+**Contents**: [The mark](#the-mark) · [How it came about](#how-it-came-about) · [Construction](#construction) · [Primary logo](#primary-logo) · [Logo with subtitle](#logo-with-subtitle) · [Symbol](#symbol--vertical-lockup) · [Avatars](#avatars) · [Social covers](#social-covers) · [Color palette](#color-palette) · [Picking the right variant](#picking-the-right-variant) · [VikiTron](#vikitron) · [Usage policy](#usage-policy)
 
 ## The mark
 
@@ -260,6 +260,41 @@ Legacy filenames continue to work via the CDN for backward compatibility:
 - Dark: `https://cdn.bizkithub.com/images/bkh-logo/bkh-dark.svg`
 
 These files are preserved under [`./brand/legacy/`](./brand/legacy/) and remain the source for the CDN. All new assets live under [`./brand/`](./brand/).
+
+## VikiTron
+
+[VikiTron](https://vikitron.com) (free webmaster and network tools: DNS, SSL, IP, robots.txt, Tor) is an **independent brand** operated by BizKitHub. It has its own visual identity, so never mix it with the BizKitHub mark or apply the BizKitHub rules above to it. The files below are copies of the artwork shipped on `vikitron.com`.
+
+<table>
+  <tr>
+    <th align="left">Logo, light background</th>
+    <th align="left">Logo, dark background</th>
+    <th align="left">Icon</th>
+  </tr>
+  <tr>
+    <td><img src="./brand/vikitron/vikitron-logo-light.svg" alt="VikiTron logo (light background)" width="260"></td>
+    <td><img src="./brand/vikitron/preview/vikitron-logo-dark-on-graphite.svg" alt="VikiTron logo (dark background)" width="260"></td>
+    <td><img src="./brand/vikitron/vikitron-icon.svg" alt="VikiTron icon" width="64"></td>
+  </tr>
+  <tr>
+    <td>
+      <a href="./brand/vikitron/vikitron-logo-light.svg">SVG</a> ·
+      <a href="./brand/vikitron/vikitron-logo-light.png">PNG</a>
+    </td>
+    <td>
+      <a href="./brand/vikitron/vikitron-logo-dark.svg">SVG</a> ·
+      <a href="./brand/vikitron/vikitron-logo-dark.png">PNG</a>
+    </td>
+    <td>
+      <a href="./brand/vikitron/vikitron-icon.svg">SVG</a> ·
+      <a href="./brand/vikitron/vikitron-icon.png">PNG</a> ·
+      <a href="./brand/vikitron/favicon.ico">ICO</a>
+    </td>
+  </tr>
+</table>
+
+- The two logo variants differ only in the colour of "tron.com" and the magnifier: `#294159` (navy) on light backgrounds, `#FFFFFF` on dark ones. "viki" stays `#E35840` in both.
+- The icon carries its own `#EC6C50` tile with a white magnifier, so one file works on light and dark backgrounds alike.
 
 ## Usage policy
 

@@ -11,6 +11,7 @@
 
 - **What Kit does** (product docs): <https://docs.bizkithub.com/en/ai-assistant-and-agents>
 - **Kit on the website**: <https://bizkithub.com/en/ai>
+- **Kit in the logo guidelines**: <https://docs.bizkithub.com/en/logo#kit> (live, animated Kit)
 - **Logo guidelines** (the mark Kit is built from): <https://docs.bizkithub.com/en/logo>
 - **Back to the brand kit**: [`../../README.md`](../../README.md)
 
@@ -150,7 +151,7 @@ All Kits on a page share one animation loop that parks when nothing moves, so an
 | [`kit-wake-storyboard-light.svg`](./kit-wake-storyboard-light.svg) / [`-dark.svg`](./kit-wake-storyboard-dark.svg) | Logo → face storyboard |
 | [`legacy/`](./legacy/) | *Agent*, the steam golem that preceded Kit (full figure + head crop, animated) |
 
-The files are rendered from the `Kit` React component, which is the source of truth for geometry and motion. It lives in two identical copies: `frontend/components/kit/Kit.tsx` (bizkithub.com) and `admin/src/components/Kit/Kit.tsx` (admin). When the component changes, port the change to [`scripts/render-kit.mjs`](../../scripts/render-kit.mjs) and regenerate (then drop the duplicate `poses/kit-awake-*.svg`, the awake pose is `kit-{light,dark}.svg`):
+The files are rendered from the `Kit` React component, which is the source of truth for geometry and motion. It lives in three identical copies: `frontend/components/kit/Kit.tsx` (bizkithub.com), `admin/src/components/Kit/Kit.tsx` (admin) and `docs/app/components/brand/Kit.tsx` (docs.bizkithub.com). When the component changes, port the change to [`scripts/render-kit.mjs`](../../scripts/render-kit.mjs) and regenerate (then drop the duplicate `poses/kit-awake-*.svg`, the awake pose is `kit-{light,dark}.svg`):
 
 ```bash
 node scripts/render-kit.mjs brand/kit

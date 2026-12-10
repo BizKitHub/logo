@@ -281,7 +281,7 @@ Kit replaced *Agent*, the steam-golem mascot, on 23 November 2026, in the admin 
 
 → **[Kit's character sheet](./brand/kit/README.md)**: meaning, story, construction, colours, poses, animation, where Kit appears, usage rules and all files.
 
-→ What Kit does in the product: [AI assistant and agents](https://docs.bizkithub.com/en/ai-assistant-and-agents) · the mark Kit is built from: [logo guidelines](https://docs.bizkithub.com/en/logo).
+→ Kit in the logo guidelines: [docs.bizkithub.com/en/logo#kit](https://docs.bizkithub.com/en/logo#kit) · what Kit does in the product: [AI assistant and agents](https://docs.bizkithub.com/en/ai-assistant-and-agents) · the mark Kit is built from: [logo guidelines](https://docs.bizkithub.com/en/logo).
 
 ## VikiTron
 
